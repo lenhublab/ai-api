@@ -12,7 +12,7 @@ client = OpenAI(
 )
 
 # Round 1
-messages = [{"role": "user", "content": "What's the highest mountain in the world?"}]
+messages = [{"role": "user", "content": "Which is the longest river in the world? "}]
 response = client.chat.completions.create(
     model="deepseek-flash",
     messages=messages
@@ -23,7 +23,7 @@ messages.append(response.choices[0].message)
 print(f"Messages Round 1: {messages}\n")
 
 # Round 2
-messages.append({"role": "user", "content": "What is the second?"})
+messages.append({"role": "user", "content": "What about the second and third longest?"})
 response = client.chat.completions.create(
     model="deepseek-flash",
     messages=messages
