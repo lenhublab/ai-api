@@ -26,10 +26,10 @@ cp env_sample .env
 
 ```bash
 # 单轮对话 Demo
-python simple_chat.py
+# python simple_chat.py
 
 # 多轮对话 Demo
-python multi_chat.py
+python multi_chat_with_completion.py
 
 # 工具调用 (Tool Calls / Function Calling) Demo
 python tool_call.py
